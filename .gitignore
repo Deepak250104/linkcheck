@@ -2,7 +2,6 @@
 .env
 .env.*
 !.env.example
-.claude/settings.local.json
 .cc-history/
 
 # python
@@ -35,5 +34,7 @@ docs/*.pdf
 
 # superseded design drafts
 docs/design/v1/
-.impeccable/hook.cache.json
-.claude/tdd-guard/
+
+# local AI-tool settings and hooks
+.claude/
+.impeccable/
