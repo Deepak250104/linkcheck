@@ -84,7 +84,7 @@ Feature size: unit tests on each rule, service tests with fake trace and lookups
 | 3 | Run `scripts/eval_speed.py --live` on a personal network; copy the median into the page row marked `data-pending="T26"` and the README speed rows | owner, then agent | page and README numbers |
 | 4 | Download the OpenPhish snapshot and the Phishing.Database list on a personal network, outside the repo; run `scripts/eval_names.py <files>`; agent fills the README rows | owner, then agent | README evaluation rows |
 | 5 | Read the Phishing.Database data-host terms on or before Sun Nov 23 | agent | second sample |
-| 6 | Create GitHub repo and Render service; go-ahead to add the remote, push and deploy | owner | deploy |
+| 6 | GitHub repo done 2026-11-30: public at github.com/Deepak250104/linkcheck, one squashed commit on `main`, first CI run green. Render service and deploy go-ahead still open | owner | deploy |
 | 7 | Deploy-day test that a forged client-address header is overwritten by Render, then set `TRUSTED_CLIENT_HEADER` | owner | per-visitor rate limiting on Render |
 | 8 | Done 2026-11-29: footer links point to `github.com/Deepak250104/linkcheck`; LICENSE holder kept as written | owner | launch |
 | 9 | Decide on proposed doc changes: SECURITY.md wording (section 2 rows, Flow B), ARCHITECTURE line about the cookie jar. AGENTS.md section 2 and the Never list: done 2026-11-29 (waiver noted, owner's go-ahead) | owner | none |
