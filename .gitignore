@@ -1,0 +1,39 @@
+# secrets and local settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.cc-history/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# downloaded data files: fetched at build time, pinned by checksum (see scripts/fetch_data.py)
+data/*
+!data/brands.json
+
+# evaluation inputs and outputs stay out of the repo
+*.csv
+*.xlsx
+eval_out/
+
+# tooling
+graphify-out/
+.gitattributes
+
+# private local notes
+plan.md
+
+# generated from docs/ARCHITECTURE.md
+docs/architecture.html
+docs/*.pdf
+.playwright-mcp/
+
+# superseded design drafts
+docs/design/v1/
+.impeccable/hook.cache.json
+.claude/tdd-guard/

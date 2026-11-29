@@ -1,0 +1,147 @@
+{
+  "request_id": "fixture-scam",
+  "verdict": "likely_scam",
+  "hops": [
+    {
+      "url": "https://short.example.test/x",
+      "host": "short.example.test",
+      "status": 301,
+      "elapsed_ms": 120,
+      "flags": [],
+      "note": "Short link service"
+    },
+    {
+      "url": "https://login-rnicrosoft.test/verify",
+      "host": "login-rnicrosoft.test",
+      "status": 200,
+      "elapsed_ms": 640,
+      "flags": [
+        "new_site"
+      ],
+      "real_name": "login-rnicrosoft.test"
+    }
+  ],
+  "final_host": "login-rnicrosoft.test",
+  "registrable_domain": "login-rnicrosoft.test",
+  "reasons": [
+    {
+      "strength": "strong",
+      "text": "The name `rnicrosoft` reads as `microsoft`, but the official site is `microsoft.com`."
+    },
+    {
+      "strength": "medium",
+      "text": "This domain was registered 4 days ago."
+    },
+    {
+      "strength": "note",
+      "text": "Registered on 13 November 2026."
+    },
+    {
+      "strength": "note",
+      "text": "Certificate issued by Let's Encrypt on 14 November 2026."
+    },
+    {
+      "strength": "note",
+      "text": "Not listed on the URLhaus blocklist."
+    }
+  ],
+  "facts": {
+    "registered_on": "2026-11-13",
+    "age_days": 4,
+    "domain_age_days": 4,
+    "cert_issuer": "Let's Encrypt",
+    "cert_not_before": "2026-11-14",
+    "cert_age_days": 3,
+    "blocklist": false
+  },
+  "checks": [
+    {
+      "id": "parse",
+      "label": "Link format",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "skeleton",
+      "label": "Same-look letters",
+      "status": "flagged",
+      "detail": ""
+    },
+    {
+      "id": "pairs",
+      "label": "Letter pairs (rn, vv)",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "typo",
+      "label": "Typos",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "mixed_scripts",
+      "label": "Mixed alphabets",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "brand_position",
+      "label": "Brand in the wrong place",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "redirects",
+      "label": "Redirects",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "domain_age",
+      "label": "Domain age",
+      "status": "flagged",
+      "detail": ""
+    },
+    {
+      "id": "certificate",
+      "label": "Certificate",
+      "status": "info",
+      "detail": ""
+    },
+    {
+      "id": "blocklist",
+      "label": "Blocklist",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "risky_action",
+      "label": "Risky action on a real site",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "shared_hosting",
+      "label": "Free hosting or tunnel",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "download",
+      "label": "File download",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "nested_link",
+      "label": "Link inside the link",
+      "status": "nothing_found",
+      "detail": ""
+    }
+  ],
+  "duration_ms": 1800,
+  "not_checked": [
+    "This checker does not run page scripts, so a redirect made by a script can be missed."
+  ]
+}

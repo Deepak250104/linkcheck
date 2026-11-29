@@ -1,0 +1,932 @@
+{
+ "brands": [
+  {
+   "name": "Google",
+   "token": "google",
+   "group": "general",
+   "domains": [
+    "google.com",
+    "gmail.com",
+    "youtube.com",
+    "youtu.be"
+   ]
+  },
+  {
+   "name": "Microsoft",
+   "token": "microsoft",
+   "group": "general",
+   "domains": [
+    "microsoft.com",
+    "microsoftonline.com",
+    "live.com",
+    "office.com",
+    "outlook.com",
+    "windows.com",
+    "bing.com",
+    "msn.com",
+    "skype.com",
+    "xbox.com",
+    "office365.com",
+    "onedrive.com",
+    "hotmail.com",
+    "azure.com"
+   ]
+  },
+  {
+   "name": "Apple",
+   "token": "apple",
+   "group": "general",
+   "domains": [
+    "apple.com",
+    "icloud.com"
+   ]
+  },
+  {
+   "name": "Amazon",
+   "token": "amazon",
+   "group": "general",
+   "domains": [
+    "amazon.com",
+    "amazon.in",
+    "amazon.co.uk",
+    "amazon.de",
+    "amazon.ca",
+    "amazon.com.au",
+    "amazon.fr",
+    "amazon.it",
+    "amazon.es",
+    "amazon.co.jp",
+    "primevideo.com",
+    "amzn.to",
+    "a.co"
+   ]
+  },
+  {
+   "name": "Facebook",
+   "token": "facebook",
+   "group": "general",
+   "domains": [
+    "facebook.com",
+    "fb.com",
+    "fb.me",
+    "messenger.com",
+    "meta.com"
+   ]
+  },
+  {
+   "name": "Instagram",
+   "token": "instagram",
+   "group": "general",
+   "domains": [
+    "instagram.com"
+   ]
+  },
+  {
+   "name": "X (Twitter)",
+   "token": "twitter",
+   "group": "general",
+   "domains": [
+    "twitter.com",
+    "x.com"
+   ]
+  },
+  {
+   "name": "LinkedIn",
+   "token": "linkedin",
+   "group": "general",
+   "domains": [
+    "linkedin.com",
+    "lnkd.in"
+   ]
+  },
+  {
+   "name": "Netflix",
+   "token": "netflix",
+   "group": "general",
+   "domains": [
+    "netflix.com"
+   ]
+  },
+  {
+   "name": "Spotify",
+   "token": "spotify",
+   "group": "general",
+   "domains": [
+    "spotify.com"
+   ]
+  },
+  {
+   "name": "Disney+",
+   "token": "disneyplus",
+   "group": "general",
+   "domains": [
+    "disneyplus.com",
+    "disney.com"
+   ]
+  },
+  {
+   "name": "PayPal",
+   "token": "paypal",
+   "group": "general",
+   "domains": [
+    "paypal.com",
+    "paypal.me",
+    "paypalobjects.com"
+   ]
+  },
+  {
+   "name": "Stripe",
+   "token": "stripe",
+   "group": "general",
+   "domains": [
+    "stripe.com"
+   ]
+  },
+  {
+   "name": "Venmo",
+   "token": "venmo",
+   "group": "general",
+   "domains": [
+    "venmo.com"
+   ]
+  },
+  {
+   "name": "Cash App",
+   "token": "cashapp",
+   "group": "general",
+   "domains": [
+    "cash.app",
+    "cashapp.com"
+   ]
+  },
+  {
+   "name": "Wise",
+   "token": "wise",
+   "group": "general",
+   "domains": [
+    "wise.com",
+    "transferwise.com"
+   ]
+  },
+  {
+   "name": "Visa",
+   "token": "visa",
+   "group": "general",
+   "domains": [
+    "visa.com"
+   ]
+  },
+  {
+   "name": "Mastercard",
+   "token": "mastercard",
+   "group": "general",
+   "domains": [
+    "mastercard.com"
+   ]
+  },
+  {
+   "name": "American Express",
+   "token": "americanexpress",
+   "group": "general",
+   "domains": [
+    "americanexpress.com"
+   ]
+  },
+  {
+   "name": "Paytm",
+   "token": "paytm",
+   "group": "general",
+   "domains": [
+    "paytm.com"
+   ]
+  },
+  {
+   "name": "PhonePe",
+   "token": "phonepe",
+   "group": "general",
+   "domains": [
+    "phonepe.com"
+   ]
+  },
+  {
+   "name": "Shopify",
+   "token": "shopify",
+   "group": "general",
+   "domains": [
+    "shopify.com"
+   ]
+  },
+  {
+   "name": "eBay",
+   "token": "ebay",
+   "group": "general",
+   "domains": [
+    "ebay.com",
+    "ebay.co.uk",
+    "ebay.de",
+    "ebay.com.au"
+   ]
+  },
+  {
+   "name": "Walmart",
+   "token": "walmart",
+   "group": "general",
+   "domains": [
+    "walmart.com"
+   ]
+  },
+  {
+   "name": "Target",
+   "token": "target",
+   "group": "general",
+   "domains": [
+    "target.com"
+   ]
+  },
+  {
+   "name": "Best Buy",
+   "token": "bestbuy",
+   "group": "general",
+   "domains": [
+    "bestbuy.com"
+   ]
+  },
+  {
+   "name": "Flipkart",
+   "token": "flipkart",
+   "group": "general",
+   "domains": [
+    "flipkart.com"
+   ]
+  },
+  {
+   "name": "Alibaba",
+   "token": "alibaba",
+   "group": "general",
+   "domains": [
+    "alibaba.com"
+   ]
+  },
+  {
+   "name": "Etsy",
+   "token": "etsy",
+   "group": "general",
+   "domains": [
+    "etsy.com"
+   ]
+  },
+  {
+   "name": "Airbnb",
+   "token": "airbnb",
+   "group": "general",
+   "domains": [
+    "airbnb.com"
+   ]
+  },
+  {
+   "name": "Uber",
+   "token": "uber",
+   "group": "general",
+   "domains": [
+    "uber.com"
+   ]
+  },
+  {
+   "name": "Booking.com",
+   "token": "booking",
+   "group": "general",
+   "domains": [
+    "booking.com"
+   ]
+  },
+  {
+   "name": "Zoom",
+   "token": "zoom",
+   "group": "general",
+   "domains": [
+    "zoom.us",
+    "zoom.com"
+   ]
+  },
+  {
+   "name": "Dropbox",
+   "token": "dropbox",
+   "group": "general",
+   "domains": [
+    "dropbox.com"
+   ]
+  },
+  {
+   "name": "Adobe",
+   "token": "adobe",
+   "group": "general",
+   "domains": [
+    "adobe.com"
+   ]
+  },
+  {
+   "name": "Salesforce",
+   "token": "salesforce",
+   "group": "general",
+   "domains": [
+    "salesforce.com"
+   ]
+  },
+  {
+   "name": "Slack",
+   "token": "slack",
+   "group": "general",
+   "domains": [
+    "slack.com"
+   ]
+  },
+  {
+   "name": "GitHub",
+   "token": "github",
+   "group": "general",
+   "domains": [
+    "github.com"
+   ]
+  },
+  {
+   "name": "Cloudflare",
+   "token": "cloudflare",
+   "group": "general",
+   "domains": [
+    "cloudflare.com"
+   ]
+  },
+  {
+   "name": "Yahoo",
+   "token": "yahoo",
+   "group": "general",
+   "domains": [
+    "yahoo.com",
+    "ymail.com"
+   ]
+  },
+  {
+   "name": "Proton",
+   "token": "proton",
+   "group": "general",
+   "domains": [
+    "proton.me",
+    "protonmail.com"
+   ]
+  },
+  {
+   "name": "DocuSign",
+   "token": "docusign",
+   "group": "general",
+   "domains": [
+    "docusign.com",
+    "docusign.net"
+   ]
+  },
+  {
+   "name": "Samsung",
+   "token": "samsung",
+   "group": "general",
+   "domains": [
+    "samsung.com"
+   ]
+  },
+  {
+   "name": "McAfee",
+   "token": "mcafee",
+   "group": "general",
+   "domains": [
+    "mcafee.com"
+   ]
+  },
+  {
+   "name": "Intuit",
+   "token": "intuit",
+   "group": "general",
+   "domains": [
+    "intuit.com",
+    "quickbooks.com",
+    "turbotax.com"
+   ]
+  },
+  {
+   "name": "GoDaddy",
+   "token": "godaddy",
+   "group": "general",
+   "domains": [
+    "godaddy.com"
+   ]
+  },
+  {
+   "name": "TikTok",
+   "token": "tiktok",
+   "group": "general",
+   "domains": [
+    "tiktok.com"
+   ]
+  },
+  {
+   "name": "Snapchat",
+   "token": "snapchat",
+   "group": "general",
+   "domains": [
+    "snapchat.com"
+   ]
+  },
+  {
+   "name": "Pinterest",
+   "token": "pinterest",
+   "group": "general",
+   "domains": [
+    "pinterest.com"
+   ]
+  },
+  {
+   "name": "Reddit",
+   "token": "reddit",
+   "group": "general",
+   "domains": [
+    "reddit.com",
+    "redd.it"
+   ]
+  },
+  {
+   "name": "Discord",
+   "token": "discord",
+   "group": "gaming_chat",
+   "domains": [
+    "discord.com",
+    "discord.gg",
+    "discordapp.com"
+   ]
+  },
+  {
+   "name": "Steam",
+   "token": "steam",
+   "group": "gaming_chat",
+   "domains": [
+    "steampowered.com",
+    "steamcommunity.com"
+   ]
+  },
+  {
+   "name": "Roblox",
+   "token": "roblox",
+   "group": "gaming_chat",
+   "domains": [
+    "roblox.com"
+   ]
+  },
+  {
+   "name": "Epic Games",
+   "token": "epicgames",
+   "group": "gaming_chat",
+   "domains": [
+    "epicgames.com",
+    "unrealengine.com",
+    "fortnite.com"
+   ]
+  },
+  {
+   "name": "Twitch",
+   "token": "twitch",
+   "group": "gaming_chat",
+   "domains": [
+    "twitch.tv"
+   ]
+  },
+  {
+   "name": "Telegram",
+   "token": "telegram",
+   "group": "gaming_chat",
+   "domains": [
+    "telegram.org",
+    "t.me",
+    "telegram.me"
+   ]
+  },
+  {
+   "name": "WhatsApp",
+   "token": "whatsapp",
+   "group": "gaming_chat",
+   "domains": [
+    "whatsapp.com",
+    "whatsapp.net",
+    "wa.me"
+   ]
+  },
+  {
+   "name": "PlayStation",
+   "token": "playstation",
+   "group": "gaming_chat",
+   "domains": [
+    "playstation.com"
+   ]
+  },
+  {
+   "name": "Minecraft",
+   "token": "minecraft",
+   "group": "gaming_chat",
+   "domains": [
+    "minecraft.net",
+    "mojang.com"
+   ]
+  },
+  {
+   "name": "Blizzard",
+   "token": "blizzard",
+   "group": "gaming_chat",
+   "domains": [
+    "blizzard.com",
+    "battle.net"
+   ]
+  },
+  {
+   "name": "Chase",
+   "token": "chase",
+   "group": "banks_us",
+   "domains": [
+    "chase.com",
+    "jpmorganchase.com"
+   ]
+  },
+  {
+   "name": "Bank of America",
+   "token": "bankofamerica",
+   "group": "banks_us",
+   "domains": [
+    "bankofamerica.com"
+   ]
+  },
+  {
+   "name": "Wells Fargo",
+   "token": "wellsfargo",
+   "group": "banks_us",
+   "domains": [
+    "wellsfargo.com"
+   ]
+  },
+  {
+   "name": "Citi",
+   "token": "citi",
+   "group": "banks_us",
+   "domains": [
+    "citi.com",
+    "citibank.com"
+   ]
+  },
+  {
+   "name": "U.S. Bank",
+   "token": "usbank",
+   "group": "banks_us",
+   "domains": [
+    "usbank.com"
+   ]
+  },
+  {
+   "name": "Capital One",
+   "token": "capitalone",
+   "group": "banks_us",
+   "domains": [
+    "capitalone.com"
+   ]
+  },
+  {
+   "name": "PNC Bank",
+   "token": "pnc",
+   "group": "banks_us",
+   "domains": [
+    "pnc.com"
+   ]
+  },
+  {
+   "name": "Truist",
+   "token": "truist",
+   "group": "banks_us",
+   "domains": [
+    "truist.com"
+   ]
+  },
+  {
+   "name": "TD Bank",
+   "token": "tdbank",
+   "group": "banks_us",
+   "domains": [
+    "tdbank.com",
+    "td.com"
+   ]
+  },
+  {
+   "name": "Navy Federal Credit Union",
+   "token": "navyfederal",
+   "group": "banks_us",
+   "domains": [
+    "navyfederal.org"
+   ]
+  },
+  {
+   "name": "State Bank of India",
+   "token": "sbi",
+   "group": "banks_india",
+   "domains": [
+    "sbi.co.in",
+    "onlinesbi.sbi",
+    "onlinesbi.com"
+   ]
+  },
+  {
+   "name": "HDFC Bank",
+   "token": "hdfcbank",
+   "group": "banks_india",
+   "domains": [
+    "hdfcbank.com"
+   ]
+  },
+  {
+   "name": "ICICI Bank",
+   "token": "icicibank",
+   "group": "banks_india",
+   "domains": [
+    "icicibank.com"
+   ]
+  },
+  {
+   "name": "Axis Bank",
+   "token": "axisbank",
+   "group": "banks_india",
+   "domains": [
+    "axisbank.com"
+   ]
+  },
+  {
+   "name": "Kotak Mahindra Bank",
+   "token": "kotak",
+   "group": "banks_india",
+   "domains": [
+    "kotak.com"
+   ]
+  },
+  {
+   "name": "Punjab National Bank",
+   "token": "pnb",
+   "group": "banks_india",
+   "domains": [
+    "pnbindia.in",
+    "netpnb.com"
+   ]
+  },
+  {
+   "name": "Bank of Baroda",
+   "token": "bankofbaroda",
+   "group": "banks_india",
+   "domains": [
+    "bankofbaroda.in"
+   ]
+  },
+  {
+   "name": "Canara Bank",
+   "token": "canarabank",
+   "group": "banks_india",
+   "domains": [
+    "canarabank.com"
+   ]
+  },
+  {
+   "name": "IndusInd Bank",
+   "token": "indusind",
+   "group": "banks_india",
+   "domains": [
+    "indusind.com"
+   ]
+  },
+  {
+   "name": "Yes Bank",
+   "token": "yesbank",
+   "group": "banks_india",
+   "domains": [
+    "yesbank.in"
+   ]
+  },
+  {
+   "name": "USPS",
+   "token": "usps",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "usps.com"
+   ]
+  },
+  {
+   "name": "FedEx",
+   "token": "fedex",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "fedex.com"
+   ]
+  },
+  {
+   "name": "DHL",
+   "token": "dhl",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "dhl.com",
+    "dhl.de"
+   ]
+  },
+  {
+   "name": "UPS",
+   "token": "ups",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "ups.com"
+   ]
+  },
+  {
+   "name": "Royal Mail",
+   "token": "royalmail",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "royalmail.com"
+   ]
+  },
+  {
+   "name": "India Post",
+   "token": "indiapost",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "indiapost.gov.in"
+   ]
+  },
+  {
+   "name": "Canada Post",
+   "token": "canadapost",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "canadapost-postescanada.ca"
+   ]
+  },
+  {
+   "name": "Australia Post",
+   "token": "auspost",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "auspost.com.au"
+   ]
+  },
+  {
+   "name": "E-ZPass New York",
+   "token": "ezpass",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "e-zpassny.com"
+   ]
+  },
+  {
+   "name": "SunPass",
+   "token": "sunpass",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "sunpass.com"
+   ]
+  },
+  {
+   "name": "FasTrak",
+   "token": "fastrak",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "bayareafastrak.org"
+   ]
+  },
+  {
+   "name": "NTTA",
+   "token": "ntta",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "ntta.org"
+   ]
+  },
+  {
+   "name": "NHAI FASTag",
+   "token": "fastag",
+   "group": "delivery_post_tolls",
+   "domains": [
+    "nhai.gov.in",
+    "ihmcl.com"
+   ]
+  },
+  {
+   "name": "MetaMask",
+   "token": "metamask",
+   "group": "crypto",
+   "domains": [
+    "metamask.io"
+   ]
+  },
+  {
+   "name": "Coinbase",
+   "token": "coinbase",
+   "group": "crypto",
+   "domains": [
+    "coinbase.com"
+   ]
+  },
+  {
+   "name": "Binance",
+   "token": "binance",
+   "group": "crypto",
+   "domains": [
+    "binance.com",
+    "binance.us"
+   ]
+  },
+  {
+   "name": "Ledger",
+   "token": "ledger",
+   "group": "crypto",
+   "domains": [
+    "ledger.com"
+   ]
+  },
+  {
+   "name": "Trust Wallet",
+   "token": "trustwallet",
+   "group": "crypto",
+   "domains": [
+    "trustwallet.com"
+   ]
+  },
+  {
+   "name": "Kraken",
+   "token": "kraken",
+   "group": "crypto",
+   "domains": [
+    "kraken.com"
+   ]
+  },
+  {
+   "name": "Crypto.com",
+   "token": "cryptocom",
+   "group": "crypto",
+   "domains": [
+    "crypto.com"
+   ]
+  },
+  {
+   "name": "Phantom",
+   "token": "phantom",
+   "group": "crypto",
+   "domains": [
+    "phantom.app"
+   ]
+  },
+  {
+   "name": "OpenSea",
+   "token": "opensea",
+   "group": "crypto",
+   "domains": [
+    "opensea.io"
+   ]
+  },
+  {
+   "name": "Trezor",
+   "token": "trezor",
+   "group": "crypto",
+   "domains": [
+    "trezor.io"
+   ]
+  }
+ ],
+ "shorteners": [
+  "bit.ly",
+  "t.co",
+  "tinyurl.com",
+  "goo.gl",
+  "ow.ly",
+  "is.gd",
+  "buff.ly",
+  "rebrand.ly",
+  "cutt.ly",
+  "shorturl.at",
+  "t.ly",
+  "tiny.cc",
+  "rb.gy",
+  "bl.ink",
+  "v.gd",
+  "s.id"
+ ],
+ "shared_hosts": [
+  "workers.dev",
+  "pages.dev",
+  "trycloudflare.com",
+  "r2.dev",
+  "vercel.app",
+  "netlify.app",
+  "herokuapp.com",
+  "github.io",
+  "web.app",
+  "firebaseapp.com",
+  "glitch.me",
+  "ngrok-free.app",
+  "repl.co",
+  "onrender.com"
+ ]
+}

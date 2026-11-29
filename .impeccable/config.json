@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "app/static/index.html"
+        ],
+        "createdAt": "2026-11-17T18:07:32.237Z",
+        "reason": "agent triage: indeterminate loading bar is in the owner-approved design (DESIGN_SYSTEM.md lines 271, 331, 359: only motion on the page, static under prefers-reduced-motion); not a marquee"
+      }
+    ]
+  }
+}

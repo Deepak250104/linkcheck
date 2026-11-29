@@ -1,0 +1,6 @@
+fastapi==0.163.1
+uvicorn==0.54.0
+httpx==0.28.1
+httpcore==1.0.9  # trace.py wraps its network_stream (ADR-024 wire cap)
+idna==3.20
+structlog==26.1.0

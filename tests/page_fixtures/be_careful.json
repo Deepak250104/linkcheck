@@ -1,0 +1,129 @@
+{
+  "request_id": "fixture-careful",
+  "verdict": "be_careful",
+  "hops": [
+    {
+      "url": "https://microsoft-support.example.test",
+      "host": "microsoft-support.example.test",
+      "status": null,
+      "elapsed_ms": null,
+      "flags": []
+    }
+  ],
+  "final_host": "microsoft-support.example.test",
+  "registrable_domain": "microsoft-support.example.test",
+  "reasons": [
+    {
+      "strength": "medium",
+      "text": "The brand name `microsoft` appears in `microsoft-support.example.test`, but the official site is `microsoft.com`."
+    },
+    {
+      "strength": "note",
+      "text": "Registered on 2 March 2019."
+    },
+    {
+      "strength": "note",
+      "text": "Not listed on the URLhaus blocklist."
+    }
+  ],
+  "facts": {
+    "registered_on": "2019-03-02",
+    "age_days": 2815,
+    "domain_age_days": 2815,
+    "cert_issuer": null,
+    "cert_not_before": null,
+    "cert_age_days": null,
+    "blocklist": false
+  },
+  "checks": [
+    {
+      "id": "parse",
+      "label": "Link format",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "skeleton",
+      "label": "Same-look letters",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "pairs",
+      "label": "Letter pairs (rn, vv)",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "typo",
+      "label": "Typos",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "mixed_scripts",
+      "label": "Mixed alphabets",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "brand_position",
+      "label": "Brand in the wrong place",
+      "status": "flagged",
+      "detail": ""
+    },
+    {
+      "id": "redirects",
+      "label": "Redirects",
+      "status": "not_run",
+      "detail": "Not run."
+    },
+    {
+      "id": "domain_age",
+      "label": "Domain age",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "certificate",
+      "label": "Certificate",
+      "status": "not_run",
+      "detail": "Not run."
+    },
+    {
+      "id": "blocklist",
+      "label": "Blocklist",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "risky_action",
+      "label": "Risky action on a real site",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "shared_hosting",
+      "label": "Free hosting or tunnel",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "download",
+      "label": "File download",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "nested_link",
+      "label": "Link inside the link",
+      "status": "nothing_found",
+      "detail": ""
+    }
+  ],
+  "duration_ms": 300,
+  "not_checked": [
+    "This checker does not run page scripts, so a redirect made by a script can be missed.",
+    "The link was not followed, so its redirects and certificate were not checked."
+  ]
+}

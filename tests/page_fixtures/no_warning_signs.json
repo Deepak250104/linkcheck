@@ -1,0 +1,128 @@
+{
+  "request_id": "fixture-clean",
+  "verdict": "no_warning_signs",
+  "hops": [
+    {
+      "url": "https://docs.example.test/docs",
+      "host": "docs.example.test",
+      "status": 200,
+      "elapsed_ms": 410,
+      "flags": []
+    }
+  ],
+  "final_host": "docs.example.test",
+  "registrable_domain": "example.test",
+  "reasons": [
+    {
+      "strength": "note",
+      "text": "Registered on 15 September 1997."
+    },
+    {
+      "strength": "note",
+      "text": "Certificate issued by Let's Encrypt on 3 November 2026."
+    },
+    {
+      "strength": "note",
+      "text": "Not listed on the URLhaus blocklist."
+    }
+  ],
+  "facts": {
+    "registered_on": "1997-09-15",
+    "age_days": 10650,
+    "domain_age_days": 10650,
+    "cert_issuer": "Let's Encrypt",
+    "cert_not_before": "2026-11-03",
+    "cert_age_days": 14,
+    "blocklist": false
+  },
+  "checks": [
+    {
+      "id": "parse",
+      "label": "Link format",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "skeleton",
+      "label": "Same-look letters",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "pairs",
+      "label": "Letter pairs (rn, vv)",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "typo",
+      "label": "Typos",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "mixed_scripts",
+      "label": "Mixed alphabets",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "brand_position",
+      "label": "Brand in the wrong place",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "redirects",
+      "label": "Redirects",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "domain_age",
+      "label": "Domain age",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "certificate",
+      "label": "Certificate",
+      "status": "info",
+      "detail": ""
+    },
+    {
+      "id": "blocklist",
+      "label": "Blocklist",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "risky_action",
+      "label": "Risky action on a real site",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "shared_hosting",
+      "label": "Free hosting or tunnel",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "download",
+      "label": "File download",
+      "status": "nothing_found",
+      "detail": ""
+    },
+    {
+      "id": "nested_link",
+      "label": "Link inside the link",
+      "status": "nothing_found",
+      "detail": ""
+    }
+  ],
+  "duration_ms": 900,
+  "not_checked": [
+    "This checker does not run page scripts, so a redirect made by a script can be missed."
+  ]
+}
