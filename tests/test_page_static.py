@@ -147,3 +147,11 @@ def test_destination_line_runs_and_builds_text_nodes_only(dest: dict, parts: lis
     )
     out = subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True)
     assert json.loads(out.stdout) == ["p", parts]
+
+
+def test_desktop_check_list_fits_two_columns() -> None:
+    # 16 checks in 7 fixed rows spilled into a squeezed third column (seen in a screenshot)
+    from app.check.service import LABELS
+
+    rows = re.search(r"\.checks \{[^}]*grid-template-rows: repeat\((\d+), auto\)", CSS)
+    assert rows and int(rows.group(1)) * 2 >= len(LABELS)
