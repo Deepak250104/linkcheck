@@ -7,6 +7,19 @@ A public web page where anyone pastes a link and sees where it really ends up, w
 
 Sixteen checks sit behind it: parse, three lookalike checks, mixed scripts, brand in the wrong place, redirect chain, domain age, certificate, blocklist, four link-only checks (risky action on a real site, free hosting or tunnel, file download, link inside the link), Cloudflare's security DNS and a static read of the final page's text (at most 64 KiB, never run). A brand signal and a context signal about the same domain (a new domain, free hosting, or a page asking for a password) combine into one strong reason. How it all works, every check and every measured number: [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md). Requirements: [docs/PRD.md](docs/PRD.md).
 
+## What it looks like
+Screenshots of the running app (local, 2026-11-30).
+
+| Start page (desktop) | A lookalike, name checks only (desktop) |
+|---|---|
+| ![Start page with the link box, the Follow the link option and the How well it works table](docs/screenshots/1-desktop-empty.png) | ![Likely a scam: the name part paypa1 reads as paypal, with the sixteen checks in two columns](docs/screenshots/2-desktop-likely-scam.png) |
+
+| A followed link (phone, 375 px) | Approved design board (Penpot) |
+|---|---|
+| ![No warning signs found for example.com, with where it goes, the page title, notes and the sixteen checks](docs/screenshots/3-mobile-followed.png) | ![The approved Penpot board for the result card with the destination line and sixteen checks](docs/design/v4/3-mobile-375-light-result-destination-line-16-checks.png) |
+
+Every layout change was drawn in Penpot and approved before any page code; all boards are in [docs/design/](docs/design/), and the spec is [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).
+
 ## Status
 **Code built, not deployed.** The test suite passes: 1,085 passed and 11 strict xfails (the known misses listed under Limits), run on 2026-11-29; CI runs ruff and the same suite on every push. There is no running service and no live link yet. Real-phishing runs, the second sample and the speed runs are still to do (see Evaluation).
 
@@ -122,19 +135,18 @@ lsof -i :8000            # no output means the port is free
 | [AGENTS.md](AGENTS.md) | Rules for AI coding agents |
 
 ## Deployment
-Planned: one Render free web service from the public GitHub repo, with CI running ruff and pytest. Not deployed; each public step waits for the owner's go-ahead.
+The code is public on GitHub, and CI runs ruff and the test suite on every push. Planned hosting: one Render free web service from this repo. Not deployed yet, so there is no live link.
 
 ## Licence
-MIT; see the `LICENSE` file (copyright holder as written there).
+MIT licence, copyright (c) 2026 Deepak. See [LICENSE](LICENSE). The downloaded data files keep their own terms (see [Data and licences](#data-and-licences)).
 
 ## Changelog
-| Date | Change | Why |
-|---|---|---|
-| 2026-11-17 | Pre-build skeleton from the approved docs | Honest state before the build starts |
-| 2026-11-17 | Budget line set to 18 hours; second phishing sample, per-technique catch rate, known misses and the page section added to Data and Evaluation | Owner-approved scope change |
-| 2026-11-17 | Design approved; second phishing list named | Design gate and kickoff sign-off |
-| 2026-11-17 | Check count now fourteen (was ten), brand list about 90 (was about 50), budget 21 hours (was 18) | Owner-approved scope round 3 |
-| 2026-11-18 | Status now "code built, not deployed" (841 passed, 20 strict xfails); module design notes and quizzes waived for the build | Fast portfolio build, owner's call |
-| 2026-11-18 | Evaluation filled for made lookalikes and Tranco; limits list known misses, cloaking, adversary-in-the-middle, device-code, IPv6 and page scripts; licence and run-it notes corrected | Measured results in `eval_out/` dated 2026-11-18 |
-| 2026-11-29 | Status, limits, data and evaluation updated for the catch-more round (before and after numbers, held-out false-alarm band); link to the new docs/HOW_IT_WORKS.md | Catch-more round measured; README was stale |
-| 2026-11-29 | Pre-publication pass: Tranco citation, data licence rows, clone-relative run command, CI fetches the pinned data | Repo going public |
+- **2026-11-30**: Screenshots and the approved design board added; desktop check list fixed to two columns of eight.
+- **2026-11-29**: Pre-publication pass: Tranco citation, data licence rows, clone-relative run command; CI fetches the pinned data.
+- **2026-11-29**: Catch-more round measured: status, limits, data and evaluation updated with before and after numbers and the held-out false-alarm band; new [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md).
+- **2026-11-18**: Evaluation filled for made lookalikes and Tranco; limits list the known misses, cloaking, adversary-in-the-middle, device-code flows, IPv6 and page scripts.
+- **2026-11-18**: Code built (841 passed, 20 strict xfails); module design notes and quizzes waived for a fast portfolio build.
+- **2026-11-17**: Fourteen checks (was ten), about 90 brands (was about 50), budget 21 hours (was 18): scope round 3.
+- **2026-11-17**: Design approved; second phishing list named.
+- **2026-11-17**: Budget 18 hours; second phishing sample, per-technique catch rate, known misses and the page section added.
+- **2026-11-17**: Pre-build skeleton from the approved docs.
